@@ -1,0 +1,2898 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/dolbeau/SPARC/Wukong-Vintage/Wukon-Vintage.kicad_sch</source>
+    <date>2026-12-03T07:51:03+0100</date>
+    <tool>Eeschema 9.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>Wukon-Vintage.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/connector/" tstamps="/00000000-0000-0000-0000-0000690b602c/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>connector_V1.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/clock54/" tstamps="/00000000-0000-0000-0000-0000690b4e9e/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>clock.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>kbd_mouse_conn.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/serial_usb/" tstamps="/00000000-0000-0000-0000-0000690dbe18/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>serial_usb.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>leds.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/Mac_ADB/" tstamps="/3d9dd646-5996-4eb9-8ef4-f9596c08859d/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>Mac_ADB.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="8" name="/sdcard/" tstamps="/da9c897c-6997-46dc-965a-872f909be610/">
+      <title_block>
+        <title>sbus-to-ztex sdcard</title>
+        <company/>
+        <rev/>
+        <date/>
+        <source>sdcard.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="9" name="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>mac_serial.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C12">
+      <value>1nF &gt;=1kV 1206</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">1206B102K202NT</field>
+        <field name="Mouser"/>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="1206B102K202NT"/>
+      <property name="Mouser" value=""/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="Wukon-Vintage.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ffa16636-6cbb-454a-bd2e-d14e2d4931e9</tstamps>
+    </comp>
+    <comp ref="R17">
+      <value>1M 1206</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">1206W4F1004T5E</field>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="1206W4F1004T5E"/>
+      <property name="Sheetname" value="Root"/>
+      <property name="Sheetfile" value="Wukon-Vintage.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>64208aed-0950-4e2c-9092-972cf97854b4</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>1uF 0805</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="connector"/>
+      <property name="Sheetfile" value="connector_V1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/connector/" tstamps="/00000000-0000-0000-0000-0000690b602c/"/>
+      <tstamps>00000000-0000-0000-0000-0000691008ed</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>1uF 0805</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="connector"/>
+      <property name="Sheetfile" value="connector_V1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/connector/" tstamps="/00000000-0000-0000-0000-0000690b602c/"/>
+      <tstamps>00000000-0000-0000-0000-0000691018db</tstamps>
+    </comp>
+    <comp ref="C21">
+      <value>1uF 0805</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="connector"/>
+      <property name="Sheetfile" value="connector_V1.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/connector/" tstamps="/00000000-0000-0000-0000-0000690b602c/"/>
+      <tstamps>00000000-0000-0000-0000-00006922ee58</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>Conn_02x20_Odd_Even</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">2.54-2*20 </field>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_02x20_Odd_Even" description="Generic connector, double row, 02x20, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="2.54-2*20 "/>
+      <property name="Sheetname" value="connector"/>
+      <property name="Sheetfile" value="connector_V1.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_2x??_*"/>
+      <sheetpath names="/connector/" tstamps="/00000000-0000-0000-0000-0000690b602c/"/>
+      <tstamps>00000000-0000-0000-0000-0000690b634f</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="clock54"/>
+      <property name="Sheetfile" value="clock.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/clock54/" tstamps="/00000000-0000-0000-0000-0000690b4e9e/"/>
+      <tstamps>00000000-0000-0000-0000-000064f9279b</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>10nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B103KB5NNNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB103</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_FH-Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B103KB5NNNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB103"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_FH-Guangdong-Fenghua-Advanced-Tech-0603B103K500NT_C57112.html"/>
+      <property name="Sheetname" value="clock54"/>
+      <property name="Sheetfile" value="clock.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/clock54/" tstamps="/00000000-0000-0000-0000-0000690b4e9e/"/>
+      <tstamps>00000000-0000-0000-0000-000064f8fad7</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF220JTCE</field>
+        <field name="MPN-ALT">ERJ-3EKF27R0V</field>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF220JTCE"/>
+      <property name="MPN-ALT" value="ERJ-3EKF27R0V"/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="clock54"/>
+      <property name="Sheetfile" value="clock.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/clock54/" tstamps="/00000000-0000-0000-0000-0000690b4e9e/"/>
+      <tstamps>00000000-0000-0000-0000-000065008ad6</tstamps>
+    </comp>
+    <comp ref="X1">
+      <value>ASE-xxxMHz</value>
+      <footprint>Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm</footprint>
+      <datasheet>http://www.abracon.com/Oscillators/ASV.pdf</datasheet>
+      <fields>
+        <field name="MPN">SX3M54.000M20F30TNN</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Oscillators_Shenzhen-SCTF-Elec-SX3M54-000M20F30TNN_C2901593.html</field>
+        <field name="Footprint">Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet">http://www.abracon.com/Oscillators/ASV.pdf</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Oscillator" part="ASE-xxxMHz" description="3.3V CMOS SMD Crystal Clock Oscillator, Abracon"/>
+      <property name="MPN" value="SX3M54.000M20F30TNN"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Oscillators_Shenzhen-SCTF-Elec-SX3M54-000M20F30TNN_C2901593.html"/>
+      <property name="Sheetname" value="clock54"/>
+      <property name="Sheetfile" value="clock.kicad_sch"/>
+      <property name="ki_keywords" value="3.3V CMOS SMD Crystal Clock Oscillator"/>
+      <property name="ki_fp_filters" value="Oscillator*SMD*Abracon*ASE*3.2x2.5mm*"/>
+      <sheetpath names="/clock54/" tstamps="/00000000-0000-0000-0000-0000690b4e9e/"/>
+      <tstamps>00000000-0000-0000-0000-0000641be3fe</tstamps>
+    </comp>
+    <comp ref="C1">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>00000000-0000-0000-0000-0000690d1d34</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>7d3d538e-cb0b-40fc-8223-09d2ac03ea03</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>1uF 0805</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>00000000-0000-0000-0000-0000692215b5</tstamps>
+    </comp>
+    <comp ref="C13">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>05778bbf-d234-42de-9933-efe3d19741e0</tstamps>
+    </comp>
+    <comp ref="C14">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>3cf5b685-94d1-4fd0-a5c7-198b8537205a</tstamps>
+    </comp>
+    <comp ref="F2">
+      <value>Polyfuse_Small</value>
+      <footprint>Fuse:Fuse_0805_2012Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Resettable fuse, polymeric positive temperature coefficient, small symbol</description>
+      <fields>
+        <field name="MPN">SMD0805B050TF</field>
+        <field name="Footprint">Fuse:Fuse_0805_2012Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="Polyfuse_Small" description="Resettable fuse, polymeric positive temperature coefficient, small symbol"/>
+      <property name="MPN" value="SMD0805B050TF"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="resettable fuse PTC PPTC polyfuse polyswitch"/>
+      <property name="ki_fp_filters" value="*polyfuse* *PTC*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>4529292f-a7fd-44ca-8815-8f13e98736dc</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>Mini-DIN-8</value>
+      <footprint>Wukong-Sun:57492671</footprint>
+      <fields>
+        <field name="MPN">5749267-1</field>
+        <field name="Footprint">Wukong-Sun:57492671</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="Mini-DIN-8" description="8-pin Mini-DIN connector"/>
+      <property name="MPN" value="5749267-1"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="Mini-DIN"/>
+      <property name="ki_fp_filters" value="MINI?DIN*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>00000000-0000-0000-0000-0000690c9d0e</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>c0cf9b55-f795-46e3-98e6-17243083f33c</tstamps>
+    </comp>
+    <comp ref="R11">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>06bd8f93-d0e1-4056-b2a7-fe6a07ada67e</tstamps>
+    </comp>
+    <comp ref="R25">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF3300TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF3300TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>b5634a73-3623-4c8c-842d-e5f765bcfd1b</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>SN74LV1T04DBV</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <description>Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5</description>
+      <fields>
+        <field name="MPN">SN74LV1T04DBVR-TP</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description">Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5</field>
+      </fields>
+      <libsource lib="Logic_LevelTranslator" part="SN74LV1T125DBV" description="Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5"/>
+      <property name="MPN" value="SN74LV1T04DBVR-TP"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="single buffer level shift"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>6170a07a-2718-4d5e-bdcd-f0ee9b105ecb</tstamps>
+    </comp>
+    <comp ref="U3">
+      <value>SN74LV1T04DBV</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <description>Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5</description>
+      <fields>
+        <field name="MPN">SN74LV1T04DBVR-TP</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description">Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5</field>
+      </fields>
+      <libsource lib="Logic_LevelTranslator" part="SN74LV1T125DBV" description="Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5"/>
+      <property name="MPN" value="SN74LV1T04DBVR-TP"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="single buffer level shift"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>6995f569-3d8c-403e-b8cd-fc2d56d07316</tstamps>
+    </comp>
+    <comp ref="U4">
+      <value>SN74LV1T04DBV</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <description>Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5</description>
+      <fields>
+        <field name="MPN">SN74LV1T04DBVR-TP</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description">Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5</field>
+      </fields>
+      <libsource lib="Logic_LevelTranslator" part="SN74LV1T125DBV" description="Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5"/>
+      <property name="MPN" value="SN74LV1T04DBVR-TP"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="single buffer level shift"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>d2afdcd5-d97e-4ee9-a0c4-e7b892673536</tstamps>
+    </comp>
+    <comp ref="U5">
+      <value>SN74LV1T04DBV</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <description>Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5</description>
+      <fields>
+        <field name="MPN">SN74LV1T04DBVR-TP</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description">Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5</field>
+      </fields>
+      <libsource lib="Logic_LevelTranslator" part="SN74LV1T125DBV" description="Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5"/>
+      <property name="MPN" value="SN74LV1T04DBVR-TP"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="single buffer level shift"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>235ce7f2-41bb-47cb-972c-a40d3b29620b</tstamps>
+    </comp>
+    <comp ref="U9">
+      <value>SRV05-4</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF</datasheet>
+      <description>ESD Protection Diodes with Low Clamping Voltage, SOT-23-6</description>
+      <fields>
+        <field name="MPN">SRV05-4-P-T7</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF</field>
+        <field name="Description">ESD Protection Diodes with Low Clamping Voltage, SOT-23-6</field>
+      </fields>
+      <libsource lib="Power_Protection" part="SRV05-4" description="ESD Protection Diodes with Low Clamping Voltage, SOT-23-6"/>
+      <property name="MPN" value="SRV05-4-P-T7"/>
+      <property name="Sheetname" value="Sun_kbd_mouse_conn.sch"/>
+      <property name="Sheetfile" value="kbd_mouse_conn.kicad_sch"/>
+      <property name="ki_keywords" value="ESD protection diodes"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Sun_kbd_mouse_conn.sch/" tstamps="/00000000-0000-0000-0000-0000690c96fd/"/>
+      <tstamps>0aa99e93-69e4-49ea-8cb2-fb0b3e3ad3c5</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>1uF 0805</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="MPN">CL21B105KBFNNNE</field>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL21B105KBFNNNE"/>
+      <property name="Sheetname" value="serial_usb"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/serial_usb/" tstamps="/00000000-0000-0000-0000-0000690dbe18/"/>
+      <tstamps>00000000-0000-0000-0000-000069223aba</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="serial_usb"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/serial_usb/" tstamps="/00000000-0000-0000-0000-0000690dbe18/"/>
+      <tstamps>23c0e163-de6c-4fb7-81b1-d02406a4715f</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="serial_usb"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/serial_usb/" tstamps="/00000000-0000-0000-0000-0000690dbe18/"/>
+      <tstamps>00000000-0000-0000-0000-0000690e004d</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="serial_usb"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/serial_usb/" tstamps="/00000000-0000-0000-0000-0000690dbe18/"/>
+      <tstamps>2aac9d00-819f-4295-8333-1899a55b5fea</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>USB_B_Mini</value>
+      <footprint>Wukong-Sun:675031020</footprint>
+      <fields>
+        <field name="MPN">675031020</field>
+        <field name="Footprint">Wukong-Sun:675031020</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector" part="USB_B_Mini" description="USB Mini Type B connector"/>
+      <property name="MPN" value="675031020"/>
+      <property name="Sheetname" value="serial_usb"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="connector USB mini"/>
+      <property name="ki_fp_filters" value="USB*Mini*B*"/>
+      <sheetpath names="/serial_usb/" tstamps="/00000000-0000-0000-0000-0000690dbe18/"/>
+      <tstamps>00000000-0000-0000-0000-0000690e37b0</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>CH342K</value>
+      <footprint>Package_SO:SSOP-10-1EP_3.9x4.9mm_P1mm_EP2.1x3.3mm</footprint>
+      <fields>
+        <field name="MPN">CH342K</field>
+        <field name="Footprint">Package_SO:SSOP-10-1EP_3.9x4.9mm_P1mm_EP2.1x3.3mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="CH342K" part="CH342K" description=""/>
+      <property name="MPN" value="CH342K"/>
+      <property name="Sheetname" value="serial_usb"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <sheetpath names="/serial_usb/" tstamps="/00000000-0000-0000-0000-0000690dbe18/"/>
+      <tstamps>b42321b2-fb74-419c-a017-1ba1f9c7d00f</tstamps>
+    </comp>
+    <comp ref="U6">
+      <value>SRV05-4</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <datasheet>http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF</datasheet>
+      <description>ESD Protection Diodes with Low Clamping Voltage, SOT-23-6</description>
+      <fields>
+        <field name="MPN">SRV05-4-P-T7</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF</field>
+        <field name="Description">ESD Protection Diodes with Low Clamping Voltage, SOT-23-6</field>
+      </fields>
+      <libsource lib="Power_Protection" part="SRV05-4" description="ESD Protection Diodes with Low Clamping Voltage, SOT-23-6"/>
+      <property name="MPN" value="SRV05-4-P-T7"/>
+      <property name="Sheetname" value="serial_usb"/>
+      <property name="Sheetfile" value="serial_usb.kicad_sch"/>
+      <property name="ki_keywords" value="ESD protection diodes"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/serial_usb/" tstamps="/00000000-0000-0000-0000-0000690dbe18/"/>
+      <tstamps>c5523267-01c7-454b-8143-082ede5c29bc</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">KT-0603R</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value="KT-0603R"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-0000649770f5</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">KT-0603R</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value="KT-0603R"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064977109</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">KT-0603R</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value="KT-0603R"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-00006497711d</tstamps>
+    </comp>
+    <comp ref="D4">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">KT-0603R</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value="KT-0603R"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064977131</tstamps>
+    </comp>
+    <comp ref="D5">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">KT-0603R</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value="KT-0603R"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064977145</tstamps>
+    </comp>
+    <comp ref="D6">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">KT-0603R</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value="KT-0603R"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064d0464a</tstamps>
+    </comp>
+    <comp ref="D7">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">KT-0603R</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value="KT-0603R"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064d0465e</tstamps>
+    </comp>
+    <comp ref="D8">
+      <value>LED</value>
+      <footprint>LED_SMD:LED_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">KT-0603R</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+        <field name="Footprint">LED_SMD:LED_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="MPN" value="KT-0603R"/>
+      <property name="Sim.Pins" value="1=K 2=A"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064d04672</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-0000649770fc</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064977110</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064977124</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064977138</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-00006497714c</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064d04651</tstamps>
+    </comp>
+    <comp ref="R9">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064d04665</tstamps>
+    </comp>
+    <comp ref="R10">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="Sheetname" value="leds"/>
+      <property name="Sheetfile" value="leds.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/leds/" tstamps="/00000000-0000-0000-0000-000069108704/"/>
+      <tstamps>00000000-0000-0000-0000-000064d04679</tstamps>
+    </comp>
+    <comp ref="C15">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Mac_ADB"/>
+      <property name="Sheetfile" value="Mac_ADB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Mac_ADB/" tstamps="/3d9dd646-5996-4eb9-8ef4-f9596c08859d/"/>
+      <tstamps>69db94e1-7c2a-48a7-817e-45d669626ace</tstamps>
+    </comp>
+    <comp ref="C16">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Mouser">603-CC603KRX7R8BB104</field>
+        <field name="Digikey">?</field>
+        <field name="LCSC"/>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Mouser" value="603-CC603KRX7R8BB104"/>
+      <property name="Digikey" value="?"/>
+      <property name="LCSC" value=""/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="Mac_ADB"/>
+      <property name="Sheetfile" value="Mac_ADB.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Mac_ADB/" tstamps="/3d9dd646-5996-4eb9-8ef4-f9596c08859d/"/>
+      <tstamps>c165e32c-6361-4590-93bb-0666177ecc96</tstamps>
+    </comp>
+    <comp ref="D9">
+      <value>5V TVS SOD-323</value>
+      <footprint>Diode_SMD:D_SOD-323</footprint>
+      <datasheet>https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sd_c_datasheet.pdf.pdf</datasheet>
+      <description>5V, 450W Discrete Bidirectional TVS Diode, SOD-323</description>
+      <fields>
+        <field name="MPN">PESD5V0S1BA</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet">https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sd_c_datasheet.pdf.pdf</field>
+        <field name="Description">5V, 450W Discrete Bidirectional TVS Diode, SOD-323</field>
+      </fields>
+      <libsource lib="Diode" part="SD05C-01F" description="5V, 450W Discrete Bidirectional TVS Diode, SOD-323"/>
+      <property name="MPN" value="PESD5V0S1BA"/>
+      <property name="Sheetname" value="Mac_ADB"/>
+      <property name="Sheetfile" value="Mac_ADB.kicad_sch"/>
+      <property name="ki_keywords" value="transient voltage suppressor thyrector transil"/>
+      <property name="ki_fp_filters" value="D?SOD?323*"/>
+      <sheetpath names="/Mac_ADB/" tstamps="/3d9dd646-5996-4eb9-8ef4-f9596c08859d/"/>
+      <tstamps>cb85b954-8ecc-42d3-88b1-d9842d41f991</tstamps>
+    </comp>
+    <comp ref="F1">
+      <value>Polyfuse_Small</value>
+      <footprint>Fuse:Fuse_0805_2012Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Resettable fuse, polymeric positive temperature coefficient, small symbol</description>
+      <fields>
+        <field name="MPN">SMD0805B050TF</field>
+        <field name="Footprint">Fuse:Fuse_0805_2012Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient, small symbol</field>
+      </fields>
+      <libsource lib="Device" part="Polyfuse_Small" description="Resettable fuse, polymeric positive temperature coefficient, small symbol"/>
+      <property name="MPN" value="SMD0805B050TF"/>
+      <property name="Sheetname" value="Mac_ADB"/>
+      <property name="Sheetfile" value="Mac_ADB.kicad_sch"/>
+      <property name="ki_keywords" value="resettable fuse PTC PPTC polyfuse polyswitch"/>
+      <property name="ki_fp_filters" value="*polyfuse* *PTC*"/>
+      <sheetpath names="/Mac_ADB/" tstamps="/3d9dd646-5996-4eb9-8ef4-f9596c08859d/"/>
+      <tstamps>ede90b50-2754-4d43-ac3a-183714f90a35</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>Mini-DIN-4</value>
+      <footprint>Wukong-Sun:MD40SM</footprint>
+      <datasheet>http://service.powerdynamics.com/ec/Catalog17/Section%2011.pdf</datasheet>
+      <description>4-pin Mini-DIN connector</description>
+      <fields>
+        <field name="MPN">MD-40SM</field>
+        <field name="Footprint">Wukong-Sun:MD40SM</field>
+        <field name="Datasheet">http://service.powerdynamics.com/ec/Catalog17/Section%2011.pdf</field>
+        <field name="Description">4-pin Mini-DIN connector</field>
+      </fields>
+      <libsource lib="Connector" part="Mini-DIN-4" description="4-pin Mini-DIN connector"/>
+      <property name="MPN" value="MD-40SM"/>
+      <property name="Sheetname" value="Mac_ADB"/>
+      <property name="Sheetfile" value="Mac_ADB.kicad_sch"/>
+      <property name="ki_keywords" value="Mini-DIN"/>
+      <property name="ki_fp_filters" value="MINI?DIN*"/>
+      <sheetpath names="/Mac_ADB/" tstamps="/3d9dd646-5996-4eb9-8ef4-f9596c08859d/"/>
+      <tstamps>7930958f-cb81-4f1a-8521-321bd6bbe4fd</tstamps>
+    </comp>
+    <comp ref="R19">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="Mac_ADB"/>
+      <property name="Sheetfile" value="Mac_ADB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Mac_ADB/" tstamps="/3d9dd646-5996-4eb9-8ef4-f9596c08859d/"/>
+      <tstamps>fdfe77e6-cc8b-47fc-9753-ec6080fe110e</tstamps>
+    </comp>
+    <comp ref="R24">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF220JTCE</field>
+        <field name="MPN-ALT">ERJ-3EKF27R0V</field>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF220JTCE"/>
+      <property name="MPN-ALT" value="ERJ-3EKF27R0V"/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="Mac_ADB"/>
+      <property name="Sheetfile" value="Mac_ADB.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Mac_ADB/" tstamps="/3d9dd646-5996-4eb9-8ef4-f9596c08859d/"/>
+      <tstamps>174468b3-fd7d-4cd2-a75e-982cf0f80c92</tstamps>
+    </comp>
+    <comp ref="U7">
+      <value>74CB3T1G125</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf</datasheet>
+      <description>Single FET Bus Switch</description>
+      <fields>
+        <field name="MPN">SN74CB3T1G125DBVR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf</field>
+        <field name="Description">Single FET Bus Switch</field>
+      </fields>
+      <libsource lib="74xGxx" part="74CB3T1G125" description="Single FET Bus Switch"/>
+      <property name="MPN" value="SN74CB3T1G125DBVR"/>
+      <property name="Sheetname" value="Mac_ADB"/>
+      <property name="Sheetfile" value="Mac_ADB.kicad_sch"/>
+      <property name="ki_keywords" value="Single FET Bus Switch"/>
+      <property name="ki_fp_filters" value="SOT* SC*"/>
+      <sheetpath names="/Mac_ADB/" tstamps="/3d9dd646-5996-4eb9-8ef4-f9596c08859d/"/>
+      <tstamps>df50e1c4-ea3b-46aa-ae7d-ffd557a500d4</tstamps>
+    </comp>
+    <comp ref="C25">
+      <value>22uF 25V 1206</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="MPN-ALT">GRM21BR60J476ME15L</field>
+        <field name="URL-ALT">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Murata-Electronics-GRM21BR60J476ME15L_C77072.html</field>
+        <field name="MPN">CL31A226KAHNNNE</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Samsung-Electro-Mechanics-CL31A476MPHNNNE_C96123.html</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN-ALT" value="GRM21BR60J476ME15L"/>
+      <property name="URL-ALT" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Murata-Electronics-GRM21BR60J476ME15L_C77072.html"/>
+      <property name="MPN" value="CL31A226KAHNNNE"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Samsung-Electro-Mechanics-CL31A476MPHNNNE_C96123.html"/>
+      <property name="Sheetname" value="sdcard"/>
+      <property name="Sheetfile" value="sdcard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/sdcard/" tstamps="/da9c897c-6997-46dc-965a-872f909be610/"/>
+      <tstamps>00000000-0000-0000-0000-0000590c7447</tstamps>
+    </comp>
+    <comp ref="C26">
+      <value>100nF 0402</value>
+      <footprint>Capacitor_SMD:C_0402_1005Metric</footprint>
+      <fields>
+        <field name="MNF1_URL">www.yageo.com</field>
+        <field name="MPN">CL05B104KB54PNC</field>
+        <field name="Digikey">?</field>
+        <field name="Koncar">?</field>
+        <field name="Side">TB</field>
+        <field name="URL">https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html</field>
+        <field name="Footprint">Capacitor_SMD:C_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MNF1_URL" value="www.yageo.com"/>
+      <property name="MPN" value="CL05B104KB54PNC"/>
+      <property name="Digikey" value="?"/>
+      <property name="Koncar" value="?"/>
+      <property name="Side" value="TB"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_YAGEO-CC0603KRX7R9BB104_C14663.html"/>
+      <property name="Sheetname" value="sdcard"/>
+      <property name="Sheetfile" value="sdcard.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/sdcard/" tstamps="/da9c897c-6997-46dc-965a-872f909be610/"/>
+      <tstamps>00000000-0000-0000-0000-000060d77ad6</tstamps>
+    </comp>
+    <comp ref="P1">
+      <value>DM3CS-SF</value>
+      <footprint>Wukong-Sun:HRS_DM3CS-SF</footprint>
+      <fields>
+        <field name="MANUFACTURER">Hirose Electric Co Ltd</field>
+        <field name="MPN">DM3CS-SF</field>
+        <field name="URL">https://www.lcsc.com/product-detail/SD-Card-Connectors_HRS-Hirose-DM3CS-SF_C202111.html</field>
+        <field name="Footprint">Wukong-Sun:HRS_DM3CS-SF</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="DM3CS-SF" part="DM3CS-SF" description=""/>
+      <property name="MANUFACTURER" value="Hirose Electric Co Ltd"/>
+      <property name="MPN" value="DM3CS-SF"/>
+      <property name="URL" value="https://www.lcsc.com/product-detail/SD-Card-Connectors_HRS-Hirose-DM3CS-SF_C202111.html"/>
+      <property name="Sheetname" value="sdcard"/>
+      <property name="Sheetfile" value="sdcard.kicad_sch"/>
+      <sheetpath names="/sdcard/" tstamps="/da9c897c-6997-46dc-965a-872f909be610/"/>
+      <tstamps>00000000-0000-0000-0000-0000641ce916</tstamps>
+    </comp>
+    <comp ref="R12">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="sdcard"/>
+      <property name="Sheetfile" value="sdcard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/sdcard/" tstamps="/da9c897c-6997-46dc-965a-872f909be610/"/>
+      <tstamps>2fb8fd13-5400-45d0-8416-023f76ac61d6</tstamps>
+    </comp>
+    <comp ref="R13">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="sdcard"/>
+      <property name="Sheetfile" value="sdcard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/sdcard/" tstamps="/da9c897c-6997-46dc-965a-872f909be610/"/>
+      <tstamps>8e756429-4aa7-45f5-935b-c1042a571efa</tstamps>
+    </comp>
+    <comp ref="R14">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="sdcard"/>
+      <property name="Sheetfile" value="sdcard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/sdcard/" tstamps="/da9c897c-6997-46dc-965a-872f909be610/"/>
+      <tstamps>c0d11418-db36-4ecc-9653-9263d09bf388</tstamps>
+    </comp>
+    <comp ref="R15">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="sdcard"/>
+      <property name="Sheetfile" value="sdcard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/sdcard/" tstamps="/da9c897c-6997-46dc-965a-872f909be610/"/>
+      <tstamps>a3bd1dcd-b341-465b-b02a-1ff9d88e1996</tstamps>
+    </comp>
+    <comp ref="R16">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="sdcard"/>
+      <property name="Sheetfile" value="sdcard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/sdcard/" tstamps="/da9c897c-6997-46dc-965a-872f909be610/"/>
+      <tstamps>c93b2085-9a4e-4fdf-be2d-a2b4daa22b04</tstamps>
+    </comp>
+    <comp ref="R26">
+      <value>22</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF220JTCE</field>
+        <field name="MPN-ALT">ERJ-3EKF27R0V</field>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF220JTCE"/>
+      <property name="MPN-ALT" value="ERJ-3EKF27R0V"/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="sdcard"/>
+      <property name="Sheetfile" value="sdcard.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/sdcard/" tstamps="/da9c897c-6997-46dc-965a-872f909be610/"/>
+      <tstamps>653266c9-b36f-45cb-bd9f-066166b97e57</tstamps>
+    </comp>
+    <comp ref="C17">
+      <value>100nF 0603</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>5f3a0a25-9fb8-4738-8ef3-f3d1559d3a88</tstamps>
+    </comp>
+    <comp ref="C18">
+      <value>100nF 0603</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>bd6e24d5-1696-474a-bad1-27aae8fc45a5</tstamps>
+    </comp>
+    <comp ref="C19">
+      <value>100nF 0603</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>9e55c7da-93b0-431d-a4e3-ce0ad931cbdd</tstamps>
+    </comp>
+    <comp ref="C20">
+      <value>100nF 0603</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>2424540c-eaae-4b28-9291-e6831a2437fc</tstamps>
+    </comp>
+    <comp ref="C22">
+      <value>100nF 0603</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>74556d01-44bb-4771-882a-28de9dcb3169</tstamps>
+    </comp>
+    <comp ref="C23">
+      <value>100nF 0603</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>3976fcfa-dbcc-4847-b48e-05122b306c37</tstamps>
+    </comp>
+    <comp ref="C24">
+      <value>100nF 0603</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Unpolarized capacitor</description>
+      <fields>
+        <field name="MPN">CC0603KRX7R9BB104</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CC0603KRX7R9BB104"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>e5a7c419-1cc8-4744-833b-8cea61ce8f71</tstamps>
+    </comp>
+    <comp ref="D10">
+      <value>SM712_SOT23</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf</datasheet>
+      <description>7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23</description>
+      <fields>
+        <field name="MPN">PSM712-LF-T7</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf</field>
+        <field name="Description">7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23</field>
+      </fields>
+      <libsource lib="Diode" part="SM712_SOT23" description="7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23"/>
+      <property name="MPN" value="PSM712-LF-T7"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="transient voltage suppressor thyrector transil"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>a04160c5-5a7b-4b92-822f-4b6224b3f039</tstamps>
+    </comp>
+    <comp ref="D11">
+      <value>SM712_SOT23</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf</datasheet>
+      <description>7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23</description>
+      <fields>
+        <field name="MPN">PSM712-LF-T7</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf</field>
+        <field name="Description">7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23</field>
+      </fields>
+      <libsource lib="Diode" part="SM712_SOT23" description="7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23"/>
+      <property name="MPN" value="PSM712-LF-T7"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="transient voltage suppressor thyrector transil"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>e329d045-089b-4fa2-94be-f763759cccf3</tstamps>
+    </comp>
+    <comp ref="IC1">
+      <value>MAX3491xSD-T</value>
+      <footprint>Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</footprint>
+      <datasheet>https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-17/DSA-339988.pdf</datasheet>
+      <description>RS-422/RS-485 Interface IC 3.3V Powered, 10Mbps and Slew-Rate Limited, True RS-485/RS-422 Transceivers</description>
+      <fields>
+        <field name="Height">1.75</field>
+        <field name="Manufacturer_Name">Analog Devices</field>
+        <field name="Manufacturer_Part_Number">MAX3491ESD+T</field>
+        <field name="Mouser Part Number">700-MAX3491ESDT</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Analog-Devices-Maxim-Integrated/MAX3491ESD%2bT?qs=LHmEVA8xxfZytIiQTUDQaQ%3D%3D</field>
+        <field name="Arrow Part Number">MAX3491ESD+T</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/max3491esdt/analog-devices.html?utm_currency=USD&amp;region=nac</field>
+        <field name="MPN">MAX3491CSD-TUDI</field>
+        <field name="Footprint">Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</field>
+        <field name="Datasheet">https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-17/DSA-339988.pdf</field>
+        <field name="Description">RS-422/RS-485 Interface IC 3.3V Powered, 10Mbps and Slew-Rate Limited, True RS-485/RS-422 Transceivers</field>
+      </fields>
+      <libsource lib="MAX3491ESD+T" part="MAX3491ESD+T" description="RS-422/RS-485 Interface IC 3.3V Powered, 10Mbps and Slew-Rate Limited, True RS-485/RS-422 Transceivers"/>
+      <property name="Height" value="1.75"/>
+      <property name="Manufacturer_Name" value="Analog Devices"/>
+      <property name="Manufacturer_Part_Number" value="MAX3491ESD+T"/>
+      <property name="Mouser Part Number" value="700-MAX3491ESDT"/>
+      <property name="Mouser Price/Stock" value="https://www.mouser.co.uk/ProductDetail/Analog-Devices-Maxim-Integrated/MAX3491ESD%2bT?qs=LHmEVA8xxfZytIiQTUDQaQ%3D%3D"/>
+      <property name="Arrow Part Number" value="MAX3491ESD+T"/>
+      <property name="Arrow Price/Stock" value="https://www.arrow.com/en/products/max3491esdt/analog-devices.html?utm_currency=USD&amp;region=nac"/>
+      <property name="MPN" value="MAX3491CSD-TUDI"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>cf35417e-2d2a-4dce-bce4-63e600739058</tstamps>
+    </comp>
+    <comp ref="J6">
+      <value>Mini-DIN-8</value>
+      <footprint>Wukong-Sun:57492671</footprint>
+      <datasheet>http://service.powerdynamics.com/ec/Catalog17/Section%2011.pdf</datasheet>
+      <description>8-pin Mini-DIN connector</description>
+      <fields>
+        <field name="MPN">5749267-1</field>
+        <field name="Footprint">Wukong-Sun:57492671</field>
+        <field name="Datasheet">http://service.powerdynamics.com/ec/Catalog17/Section%2011.pdf</field>
+        <field name="Description">8-pin Mini-DIN connector</field>
+      </fields>
+      <libsource lib="Connector" part="Mini-DIN-8" description="8-pin Mini-DIN connector"/>
+      <property name="MPN" value="5749267-1"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="Mini-DIN"/>
+      <property name="ki_fp_filters" value="MINI?DIN*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>514c03f2-7f3f-4a65-af60-acc3e1ff0834</tstamps>
+    </comp>
+    <comp ref="R18">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF1001TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF1001TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>e559a15a-7a65-47ed-b2ea-362711180579</tstamps>
+    </comp>
+    <comp ref="R20">
+      <value>10Ω 0402</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">0402WGF100JTCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF100JTCE"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>97c09b3d-3725-4e29-b14b-77c5a552e70b</tstamps>
+    </comp>
+    <comp ref="R21">
+      <value>10Ω 0402</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <datasheet>~</datasheet>
+      <description>Resistor</description>
+      <fields>
+        <field name="MPN">0402WGF100JTCE</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF100JTCE"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>e5ea7ce6-19ff-444f-8315-602d2dd37f11</tstamps>
+    </comp>
+    <comp ref="R22">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>c061053c-033d-4b8f-8112-a103f1ea7f58</tstamps>
+    </comp>
+    <comp ref="R23">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0402_1005Metric</footprint>
+      <fields>
+        <field name="MPN">0402WGF4701TCE</field>
+        <field name="MPN-ALT"/>
+        <field name="URL">https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html</field>
+        <field name="Footprint">Resistor_SMD:R_0402_1005Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="MPN" value="0402WGF4701TCE"/>
+      <property name="MPN-ALT" value=""/>
+      <property name="URL" value="https://lcsc.com/product-detail/Chip-Resistor-Surface-Mount_UNI-ROYAL-Uniroyal-Elec-0603WAF270JT5E_C25190.html"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>d441c07b-b523-42ae-af17-008513e1a0de</tstamps>
+    </comp>
+    <comp ref="U8">
+      <value>MAX3232</value>
+      <footprint>Package_SO:TSSOP-16_4.4x5mm_P0.65mm</footprint>
+      <datasheet>https://datasheets.maximintegrated.com/en/ds/MAX3222-MAX3241.pdf</datasheet>
+      <description>3.0V to 5.5V, Low-Power, up to 1Mbps, True RS-232 Transceivers Using Four 0.1μF External Capacitors</description>
+      <fields>
+        <field name="MPN-ORIG">MAX3232CPWR</field>
+        <field name="MPN">SP3232EEY-L/TR</field>
+        <field name="Footprint">Package_SO:TSSOP-16_4.4x5mm_P0.65mm</field>
+        <field name="Datasheet">https://datasheets.maximintegrated.com/en/ds/MAX3222-MAX3241.pdf</field>
+        <field name="Description">3.0V to 5.5V, Low-Power, up to 1Mbps, True RS-232 Transceivers Using Four 0.1μF External Capacitors</field>
+      </fields>
+      <libsource lib="Interface_UART" part="MAX3232" description="3.0V to 5.5V, Low-Power, up to 1Mbps, True RS-232 Transceivers Using Four 0.1μF External Capacitors"/>
+      <property name="MPN-ORIG" value="MAX3232CPWR"/>
+      <property name="MPN" value="SP3232EEY-L/TR"/>
+      <property name="Sheetname" value="Mac_serial"/>
+      <property name="Sheetfile" value="mac_serial.kicad_sch"/>
+      <property name="ki_keywords" value="rs232 uart transceiver line-driver"/>
+      <property name="ki_fp_filters" value="SOIC*P1.27mm* DIP*W7.62mm* TSSOP*4.4x5mm*P0.65mm*"/>
+      <sheetpath names="/Mac_serial/" tstamps="/e244e74d-0e64-47a3-be95-8ac018170a07/"/>
+      <tstamps>8c592370-0fbe-4ecb-98c6-18564f6755dd</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="74xGxx" part="74CB3T1G125">
+      <description>Single FET Bus Switch</description>
+      <docs>http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf</docs>
+      <footprints>
+        <fp>SOT*</fp>
+        <fp>SC*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74CB3T1G125</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">http://www.ti.com/lit/sg/scyt129e/scyt129e.pdf</field>
+        <field name="Description">Single FET Bus Switch</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~{OE}" type="input"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="B" type="tri_state"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="CH342K" part="CH342K">
+      <fields>
+        <field name="Reference">U2</field>
+        <field name="Value">CH342K</field>
+        <field name="Footprint">Package_SO:SSOP-10-1EP_3.9x4.9mm_P1mm_EP2.1x3.3mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MPN">CH340N</field>
+      </fields>
+      <pins>
+        <pin num="1" name="UD+" type="bidirectional"/>
+        <pin num="2" name="UD-" type="bidirectional"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="VDD5" type="power_in"/>
+        <pin num="5" name="TXD1" type="output"/>
+        <pin num="6" name="RXD1" type="input"/>
+        <pin num="7" name="VIO" type="passive"/>
+        <pin num="8" name="TXD0" type="output"/>
+        <pin num="9" name="RXD0" type="input"/>
+        <pin num="10" name="V3" type="passive"/>
+        <pin num="11" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Mini-DIN-4">
+      <description>4-pin Mini-DIN connector</description>
+      <docs>http://service.powerdynamics.com/ec/Catalog17/Section%2011.pdf</docs>
+      <footprints>
+        <fp>MINI?DIN*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Mini-DIN-4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">http://service.powerdynamics.com/ec/Catalog17/Section%2011.pdf</field>
+        <field name="Description">4-pin Mini-DIN connector</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="Mini-DIN-8">
+      <description>8-pin Mini-DIN connector</description>
+      <docs>http://service.powerdynamics.com/ec/Catalog17/Section%2011.pdf</docs>
+      <footprints>
+        <fp>MINI?DIN*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Mini-DIN-8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">http://service.powerdynamics.com/ec/Catalog17/Section%2011.pdf</field>
+        <field name="Description">8-pin Mini-DIN connector</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+        <pin num="4" name="" type="passive"/>
+        <pin num="5" name="" type="passive"/>
+        <pin num="6" name="" type="passive"/>
+        <pin num="7" name="" type="passive"/>
+        <pin num="8" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="USB_B_Mini">
+      <description>USB Mini Type B connector</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>USB*Mini*B*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_B_Mini</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">USB Mini Type B connector</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VBUS" type="power_out"/>
+        <pin num="2" name="D-" type="bidirectional"/>
+        <pin num="3" name="D+" type="bidirectional"/>
+        <pin num="4" name="ID" type="passive"/>
+        <pin num="5" name="GND" type="power_out"/>
+        <pin num="6" name="Shield" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_02x20_Odd_Even">
+      <description>Generic connector, double row, 02x20, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_2x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_02x20_Odd_Even</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, double row, 02x20, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+        <pin num="11" name="Pin_11" type="passive"/>
+        <pin num="12" name="Pin_12" type="passive"/>
+        <pin num="13" name="Pin_13" type="passive"/>
+        <pin num="14" name="Pin_14" type="passive"/>
+        <pin num="15" name="Pin_15" type="passive"/>
+        <pin num="16" name="Pin_16" type="passive"/>
+        <pin num="17" name="Pin_17" type="passive"/>
+        <pin num="18" name="Pin_18" type="passive"/>
+        <pin num="19" name="Pin_19" type="passive"/>
+        <pin num="20" name="Pin_20" type="passive"/>
+        <pin num="21" name="Pin_21" type="passive"/>
+        <pin num="22" name="Pin_22" type="passive"/>
+        <pin num="23" name="Pin_23" type="passive"/>
+        <pin num="24" name="Pin_24" type="passive"/>
+        <pin num="25" name="Pin_25" type="passive"/>
+        <pin num="26" name="Pin_26" type="passive"/>
+        <pin num="27" name="Pin_27" type="passive"/>
+        <pin num="28" name="Pin_28" type="passive"/>
+        <pin num="29" name="Pin_29" type="passive"/>
+        <pin num="30" name="Pin_30" type="passive"/>
+        <pin num="31" name="Pin_31" type="passive"/>
+        <pin num="32" name="Pin_32" type="passive"/>
+        <pin num="33" name="Pin_33" type="passive"/>
+        <pin num="34" name="Pin_34" type="passive"/>
+        <pin num="35" name="Pin_35" type="passive"/>
+        <pin num="36" name="Pin_36" type="passive"/>
+        <pin num="37" name="Pin_37" type="passive"/>
+        <pin num="38" name="Pin_38" type="passive"/>
+        <pin num="39" name="Pin_39" type="passive"/>
+        <pin num="40" name="Pin_40" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="DM3CS-SF" part="DM3CS-SF">
+      <fields>
+        <field name="Reference">P</field>
+        <field name="Value">DM3CS-SF</field>
+        <field name="Footprint">HRS_DM3CS-SF</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+        <field name="MANUFACTURER">Hirose Electric Co Ltd</field>
+      </fields>
+      <pins>
+        <pin num="1" name="DAT2" type="bidirectional"/>
+        <pin num="2" name="DAT3" type="bidirectional"/>
+        <pin num="3" name="CMD" type="input"/>
+        <pin num="4" name="VDD" type="power_in"/>
+        <pin num="5" name="CLK" type="input"/>
+        <pin num="6" name="VSS" type="passive"/>
+        <pin num="7" name="DAT0" type="bidirectional"/>
+        <pin num="8" name="DAT1" type="bidirectional"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Polyfuse_Small">
+      <description>Resettable fuse, polymeric positive temperature coefficient, small symbol</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>*polyfuse*</fp>
+        <fp>*PTC*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Polyfuse_Small</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient, small symbol</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="SD05C-01F">
+      <description>5V, 450W Discrete Bidirectional TVS Diode, SOD-323</description>
+      <docs>https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sd_c_datasheet.pdf.pdf</docs>
+      <footprints>
+        <fp>D?SOD?323*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">SD05C-01F</field>
+        <field name="Footprint">Diode_SMD:D_SOD-323</field>
+        <field name="Datasheet">https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sd_c_datasheet.pdf.pdf</field>
+        <field name="Description">5V, 450W Discrete Bidirectional TVS Diode, SOD-323</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="SM712_SOT23">
+      <description>7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23</description>
+      <docs>https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">SM712_SOT23</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.littelfuse.com/~/media/electronics/datasheets/tvs_diode_arrays/littelfuse_tvs_diode_array_sm712_datasheet.pdf.pdf</field>
+        <field name="Description">7V/12V, 600W Asymmetrical TVS Diode Array, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+        <pin num="3" name="common" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="Interface_UART" part="MAX3232">
+      <description>3.0V to 5.5V, Low-Power, up to 1Mbps, True RS-232 Transceivers Using Four 0.1μF External Capacitors</description>
+      <docs>https://datasheets.maximintegrated.com/en/ds/MAX3222-MAX3241.pdf</docs>
+      <footprints>
+        <fp>SOIC*P1.27mm*</fp>
+        <fp>DIP*W7.62mm*</fp>
+        <fp>TSSOP*4.4x5mm*P0.65mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MAX3232</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://datasheets.maximintegrated.com/en/ds/MAX3222-MAX3241.pdf</field>
+        <field name="Description">3.0V to 5.5V, Low-Power, up to 1Mbps, True RS-232 Transceivers Using Four 0.1μF External Capacitors</field>
+      </fields>
+      <pins>
+        <pin num="1" name="C1+" type="passive"/>
+        <pin num="2" name="VS+" type="power_out"/>
+        <pin num="3" name="C1-" type="passive"/>
+        <pin num="4" name="C2+" type="passive"/>
+        <pin num="5" name="C2-" type="passive"/>
+        <pin num="6" name="VS-" type="power_out"/>
+        <pin num="7" name="T2OUT" type="output"/>
+        <pin num="8" name="R2IN" type="input"/>
+        <pin num="9" name="R2OUT" type="output"/>
+        <pin num="10" name="T2IN" type="input"/>
+        <pin num="11" name="T1IN" type="input"/>
+        <pin num="12" name="R1OUT" type="output"/>
+        <pin num="13" name="R1IN" type="input"/>
+        <pin num="14" name="T1OUT" type="output"/>
+        <pin num="15" name="GND" type="power_in"/>
+        <pin num="16" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Logic_LevelTranslator" part="SN74LV1T125DBV">
+      <description>Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5</description>
+      <docs>https://www.ti.com/lit/ds/symlink/sn74lv1t125.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LV1T125DBV</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74lv1t125.pdf</field>
+        <field name="Description">Single Power Supply, Single Buffer Gate with 3-State Output, CMOS Logic Level Shifter Level Shifter, SOT-23-5</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~{OE}" type="input"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="MAX3491ESD+T" part="MAX3491ESD+T">
+      <description>RS-422/RS-485 Interface IC 3.3V Powered, 10Mbps and Slew-Rate Limited, True RS-485/RS-422 Transceivers</description>
+      <docs>https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-17/DSA-339988.pdf</docs>
+      <fields>
+        <field name="Reference">IC</field>
+        <field name="Value">MAX3491ESD+T</field>
+        <field name="Footprint">SOIC127P600X175-14N</field>
+        <field name="Datasheet">https://datasheet.datasheetarchive.com/originals/distributors/Datasheets-17/DSA-339988.pdf</field>
+        <field name="Description">RS-422/RS-485 Interface IC 3.3V Powered, 10Mbps and Slew-Rate Limited, True RS-485/RS-422 Transceivers</field>
+        <field name="Height">1.75</field>
+        <field name="Manufacturer_Name">Analog Devices</field>
+        <field name="Manufacturer_Part_Number">MAX3491ESD+T</field>
+        <field name="Mouser Part Number">700-MAX3491ESDT</field>
+        <field name="Mouser Price/Stock">https://www.mouser.co.uk/ProductDetail/Analog-Devices-Maxim-Integrated/MAX3491ESD%2bT?qs=LHmEVA8xxfZytIiQTUDQaQ%3D%3D</field>
+        <field name="Arrow Part Number">MAX3491ESD+T</field>
+        <field name="Arrow Price/Stock">https://www.arrow.com/en/products/max3491esdt/analog-devices.html?utm_currency=USD&amp;region=nac</field>
+      </fields>
+      <pins>
+        <pin num="1" name="N.C._1" type="passive"/>
+        <pin num="2" name="RO" type="passive"/>
+        <pin num="3" name="~{RE}" type="passive"/>
+        <pin num="4" name="DE" type="passive"/>
+        <pin num="5" name="DI" type="passive"/>
+        <pin num="6" name="GND_1" type="passive"/>
+        <pin num="7" name="GND_2" type="passive"/>
+        <pin num="8" name="N.C._2" type="passive"/>
+        <pin num="9" name="Y" type="passive"/>
+        <pin num="10" name="Z" type="passive"/>
+        <pin num="11" name="B" type="passive"/>
+        <pin num="12" name="A" type="passive"/>
+        <pin num="13" name="VCC_1" type="passive"/>
+        <pin num="14" name="VCC_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Oscillator" part="ASE-xxxMHz">
+      <description>3.3V CMOS SMD Crystal Clock Oscillator, Abracon</description>
+      <docs>http://www.abracon.com/Oscillators/ASV.pdf</docs>
+      <footprints>
+        <fp>Oscillator*SMD*Abracon*ASE*3.2x2.5mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">ASE-xxxMHz</field>
+        <field name="Footprint">Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet">http://www.abracon.com/Oscillators/ASV.pdf</field>
+        <field name="Description">3.3V CMOS SMD Crystal Clock Oscillator, Abracon</field>
+      </fields>
+      <pins>
+        <pin num="1" name="EN" type="input"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="OUT" type="output"/>
+        <pin num="4" name="Vdd" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Power_Protection" part="SRV05-4">
+      <description>ESD Protection Diodes with Low Clamping Voltage, SOT-23-6</description>
+      <docs>http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SRV05-4</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet">http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF</field>
+        <field name="Description">ESD Protection Diodes with Low Clamping Voltage, SOT-23-6</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IO1" type="passive"/>
+        <pin num="2" name="VN" type="passive"/>
+        <pin num="3" name="IO2" type="passive"/>
+        <pin num="4" name="IO3" type="passive"/>
+        <pin num="5" name="VP" type="passive"/>
+        <pin num="6" name="IO4" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="74xGxx">
+      <uri>/app/extensions/Library/symbols//74xGxx.kicad_sym</uri>
+    </library>
+    <library logical="CH342K">
+      <uri>/home/dolbeau/SPARC/Wukong-Vintage/CH342K.kicad_sym</uri>
+    </library>
+    <library logical="Connector">
+      <uri>/app/extensions/Library/symbols//Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>/app/extensions/Library/symbols//Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="DM3CS-SF">
+      <uri>/home/dolbeau/SPARC/Wukong-Vintage/DM3CS-SF.lib</uri>
+    </library>
+    <library logical="Device">
+      <uri>/app/extensions/Library/symbols//Device.kicad_sym</uri>
+    </library>
+    <library logical="Diode">
+      <uri>/app/extensions/Library/symbols//Diode.kicad_sym</uri>
+    </library>
+    <library logical="Interface_UART">
+      <uri>/app/extensions/Library/symbols//Interface_UART.kicad_sym</uri>
+    </library>
+    <library logical="Logic_LevelTranslator">
+      <uri>/app/extensions/Library/symbols//Logic_LevelTranslator.kicad_sym</uri>
+    </library>
+    <library logical="MAX3491ESD+T">
+      <uri>/home/dolbeau/SPARC/Wukong-Vintage/MAX3491ESD+T.kicad_sym</uri>
+    </library>
+    <library logical="Oscillator">
+      <uri>/app/extensions/Library/symbols//Oscillator.kicad_sym</uri>
+    </library>
+    <library logical="Power_Protection">
+      <uri>/app/extensions/Library/symbols//Power_Protection.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3" class="Default">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="IC1" pin="13" pinfunction="VCC_1" pintype="passive"/>
+      <node ref="IC1" pin="14" pinfunction="VCC_2" pintype="passive"/>
+      <node ref="J1" pin="39" pinfunction="Pin_39" pintype="passive"/>
+      <node ref="J1" pin="40" pinfunction="Pin_40" pintype="passive"/>
+      <node ref="P1" pin="4" pinfunction="VDD" pintype="power_in"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="VIO" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U7" pin="5" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U8" pin="16" pinfunction="VCC" pintype="power_in"/>
+      <node ref="X1" pin="4" pinfunction="Vdd" pintype="power_in"/>
+    </net>
+    <net code="2" name="+5V" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="F2" pin="2" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R19" pin="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U4" pin="5" pinfunction="VCC" pintype="power_in"/>
+      <node ref="U9" pin="5" pinfunction="VP" pintype="passive"/>
+    </net>
+    <net code="3" name="/FPGA_GPin" class="Default">
+      <node ref="J1" pin="11" pinfunction="Pin_11" pintype="passive"/>
+      <node ref="U8" pin="9" pinfunction="R2OUT" pintype="output"/>
+    </net>
+    <net code="4" name="/FPGA_HSKi_Clock" class="Default">
+      <node ref="J1" pin="9" pinfunction="Pin_9" pintype="passive"/>
+      <node ref="U8" pin="12" pinfunction="R1OUT" pintype="output"/>
+    </net>
+    <net code="5" name="/FPGA_HSKo" class="Default">
+      <node ref="J1" pin="10" pinfunction="Pin_10" pintype="passive"/>
+      <node ref="U8" pin="11" pinfunction="T1IN" pintype="input"/>
+    </net>
+    <net code="6" name="/FPGA_RXD" class="Default">
+      <node ref="IC1" pin="2" pinfunction="RO" pintype="passive"/>
+      <node ref="J1" pin="12" pinfunction="Pin_12" pintype="passive"/>
+    </net>
+    <net code="7" name="/FPGA_TXD" class="Default">
+      <node ref="IC1" pin="5" pinfunction="DI" pintype="passive"/>
+      <node ref="J1" pin="14" pinfunction="Pin_14" pintype="passive"/>
+    </net>
+    <net code="8" name="/FPGA_TX_EN" class="Default">
+      <node ref="IC1" pin="4" pinfunction="DE" pintype="passive"/>
+      <node ref="J1" pin="13" pinfunction="Pin_13" pintype="passive"/>
+      <node ref="R18" pin="1" pintype="passive"/>
+    </net>
+    <net code="9" name="/KBD_RX" class="Default">
+      <node ref="J1" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="U5" pin="4" pinfunction="Y" pintype="output"/>
+    </net>
+    <net code="10" name="/KBD_TX" class="Default">
+      <node ref="J1" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="A" pintype="input"/>
+    </net>
+    <net code="11" name="/MOUSE_RX" class="Default">
+      <node ref="J1" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="U3" pin="4" pinfunction="Y" pintype="output"/>
+    </net>
+    <net code="12" name="/MOUSE_TX" class="Default">
+      <node ref="J1" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="U4" pin="2" pinfunction="A" pintype="input"/>
+    </net>
+    <net code="13" name="/Mac_ADB/5V_ADB" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J4" pin="3" pintype="passive"/>
+    </net>
+    <net code="14" name="/Mac_ADB/data" class="Default">
+      <node ref="D9" pin="2" pinfunction="A2" pintype="passive"/>
+      <node ref="J4" pin="1" pintype="passive"/>
+      <node ref="R24" pin="2" pintype="passive"/>
+    </net>
+    <net code="15" name="/Mac_serial/GPin" class="Default">
+      <node ref="J6" pin="7" pintype="passive"/>
+      <node ref="U8" pin="8" pinfunction="R2IN" pintype="input"/>
+    </net>
+    <net code="16" name="/Mac_serial/HSKi_Clock" class="Default">
+      <node ref="J6" pin="2" pintype="passive"/>
+      <node ref="U8" pin="13" pinfunction="R1IN" pintype="input"/>
+    </net>
+    <net code="17" name="/Mac_serial/HSKo" class="Default">
+      <node ref="J6" pin="1" pintype="passive"/>
+      <node ref="U8" pin="14" pinfunction="T1OUT" pintype="output"/>
+    </net>
+    <net code="18" name="/Mac_serial/RxD+" class="Default">
+      <node ref="D10" pin="1" pinfunction="A1" pintype="passive"/>
+      <node ref="J6" pin="8" pintype="passive"/>
+      <node ref="R22" pin="1" pintype="passive"/>
+    </net>
+    <net code="19" name="/Mac_serial/RxD-" class="Default">
+      <node ref="D10" pin="2" pinfunction="A2" pintype="passive"/>
+      <node ref="J6" pin="5" pintype="passive"/>
+      <node ref="R23" pin="1" pintype="passive"/>
+    </net>
+    <net code="20" name="/Mac_serial/TxD+" class="Default">
+      <node ref="D11" pin="2" pinfunction="A2" pintype="passive"/>
+      <node ref="J6" pin="6" pintype="passive"/>
+      <node ref="R21" pin="1" pintype="passive"/>
+    </net>
+    <net code="21" name="/Mac_serial/TxD-" class="Default">
+      <node ref="D11" pin="1" pinfunction="A1" pintype="passive"/>
+      <node ref="J6" pin="3" pintype="passive"/>
+      <node ref="R20" pin="1" pintype="passive"/>
+    </net>
+    <net code="22" name="/SD_CLK" class="Default">
+      <node ref="J1" pin="34" pinfunction="Pin_34" pintype="passive"/>
+      <node ref="R26" pin="2" pintype="passive"/>
+    </net>
+    <net code="23" name="/SD_CMD" class="Default">
+      <node ref="J1" pin="33" pinfunction="Pin_33" pintype="passive"/>
+      <node ref="P1" pin="3" pinfunction="CMD" pintype="input"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="24" name="/SD_D0" class="Default">
+      <node ref="J1" pin="35" pinfunction="Pin_35" pintype="passive"/>
+      <node ref="P1" pin="7" pinfunction="DAT0" pintype="bidirectional"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="25" name="/SD_D1" class="Default">
+      <node ref="J1" pin="36" pinfunction="Pin_36" pintype="passive"/>
+      <node ref="P1" pin="8" pinfunction="DAT1" pintype="bidirectional"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+    </net>
+    <net code="26" name="/SD_D2" class="Default">
+      <node ref="J1" pin="29" pinfunction="Pin_29" pintype="passive"/>
+      <node ref="P1" pin="1" pinfunction="DAT2" pintype="bidirectional"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+    </net>
+    <net code="27" name="/SD_D3" class="Default">
+      <node ref="J1" pin="31" pinfunction="Pin_31" pintype="passive"/>
+      <node ref="P1" pin="2" pinfunction="DAT3" pintype="bidirectional"/>
+      <node ref="R16" pin="1" pintype="passive"/>
+    </net>
+    <net code="28" name="/Sun_kbd_mouse_conn.sch/5V_Sun" class="Default">
+      <node ref="F2" pin="1" pintype="passive"/>
+      <node ref="J2" pin="3" pintype="passive"/>
+      <node ref="J2" pin="8" pintype="passive"/>
+    </net>
+    <net code="29" name="/Sun_kbd_mouse_conn.sch/kbd_rx" class="Default">
+      <node ref="J2" pin="6" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="A" pintype="input"/>
+      <node ref="U9" pin="3" pinfunction="IO2" pintype="passive"/>
+    </net>
+    <net code="30" name="/Sun_kbd_mouse_conn.sch/kbd_tx" class="Default">
+      <node ref="J2" pin="5" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="Y" pintype="output"/>
+      <node ref="U9" pin="6" pinfunction="IO4" pintype="passive"/>
+    </net>
+    <net code="31" name="/Sun_kbd_mouse_conn.sch/mouse_rx" class="Default">
+      <node ref="J2" pin="4" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="A" pintype="input"/>
+      <node ref="U9" pin="4" pinfunction="IO3" pintype="passive"/>
+    </net>
+    <net code="32" name="/Sun_kbd_mouse_conn.sch/mouse_tx__power_on" class="Default">
+      <node ref="R25" pin="2" pintype="passive"/>
+      <node ref="U4" pin="4" pinfunction="Y" pintype="output"/>
+      <node ref="U9" pin="1" pinfunction="IO1" pintype="passive"/>
+    </net>
+    <net code="33" name="/connector/AA24" class="Default">
+      <node ref="J1" pin="7" pinfunction="Pin_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="34" name="/connector/AB25" class="Default">
+      <node ref="J1" pin="8" pinfunction="Pin_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="/connector/V18" class="Default">
+      <node ref="J1" pin="27" pinfunction="Pin_27" pintype="passive+no_connect"/>
+    </net>
+    <net code="36" name="/connector/Y23_SRCC_L11N" class="Default">
+      <node ref="J1" pin="16" pinfunction="Pin_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="/serial_usb/USB_D+" class="Default">
+      <node ref="J3" pin="3" pinfunction="D+" pintype="bidirectional"/>
+      <node ref="U2" pin="1" pinfunction="UD+" pintype="bidirectional"/>
+      <node ref="U6" pin="1" pinfunction="IO1" pintype="passive"/>
+    </net>
+    <net code="38" name="/serial_usb/USB_D-" class="Default">
+      <node ref="J3" pin="2" pinfunction="D-" pintype="bidirectional"/>
+      <node ref="U2" pin="2" pinfunction="UD-" pintype="bidirectional"/>
+      <node ref="U6" pin="6" pinfunction="IO4" pintype="passive"/>
+    </net>
+    <net code="39" name="/serial_usb/VBus" class="Default">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="VBUS" pintype="power_out"/>
+      <node ref="U2" pin="4" pinfunction="VDD5" pintype="power_in"/>
+      <node ref="U6" pin="5" pinfunction="VP" pintype="passive"/>
+    </net>
+    <net code="40" name="ADB_data" class="Default">
+      <node ref="J1" pin="17" pinfunction="Pin_17" pintype="passive"/>
+      <node ref="U7" pin="4" pinfunction="B" pintype="tri_state"/>
+    </net>
+    <net code="41" name="CLK54" class="Default">
+      <node ref="J1" pin="15" pinfunction="Pin_15" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+    <net code="42" name="GND" class="pwr">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D10" pin="3" pinfunction="common" pintype="input"/>
+      <node ref="D11" pin="3" pinfunction="common" pintype="input"/>
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D3" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D7" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D8" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D9" pin="1" pinfunction="A1" pintype="passive"/>
+      <node ref="IC1" pin="3" pinfunction="~{RE}" pintype="passive"/>
+      <node ref="IC1" pin="6" pinfunction="GND_1" pintype="passive"/>
+      <node ref="IC1" pin="7" pinfunction="GND_2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J1" pin="37" pinfunction="Pin_37" pintype="passive"/>
+      <node ref="J1" pin="38" pinfunction="Pin_38" pintype="passive"/>
+      <node ref="J2" pin="1" pintype="passive"/>
+      <node ref="J2" pin="2" pintype="passive"/>
+      <node ref="J3" pin="5" pinfunction="GND" pintype="power_out"/>
+      <node ref="J4" pin="4" pintype="passive"/>
+      <node ref="J6" pin="4" pintype="passive"/>
+      <node ref="P1" pin="6" pinfunction="VSS" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="~{OE}" pintype="input"/>
+      <node ref="U1" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="11" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U3" pin="1" pinfunction="~{OE}" pintype="input"/>
+      <node ref="U3" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="~{OE}" pintype="input"/>
+      <node ref="U4" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="~{OE}" pintype="input"/>
+      <node ref="U5" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U6" pin="2" pinfunction="VN" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="~{OE}" pintype="input"/>
+      <node ref="U7" pin="3" pinfunction="GND" pintype="power_in"/>
+      <node ref="U8" pin="10" pinfunction="T2IN" pintype="input"/>
+      <node ref="U8" pin="15" pinfunction="GND" pintype="power_in"/>
+      <node ref="U9" pin="2" pinfunction="VN" pintype="passive"/>
+      <node ref="X1" pin="2" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="43" name="LED0" class="Default">
+      <node ref="J1" pin="32" pinfunction="Pin_32" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+    </net>
+    <net code="44" name="LED1" class="Default">
+      <node ref="J1" pin="30" pinfunction="Pin_30" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="45" name="LED2" class="Default">
+      <node ref="J1" pin="28" pinfunction="Pin_28" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="46" name="LED3" class="Default">
+      <node ref="J1" pin="26" pinfunction="Pin_26" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+    </net>
+    <net code="47" name="LED4" class="Default">
+      <node ref="J1" pin="24" pinfunction="Pin_24" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="48" name="LED5" class="Default">
+      <node ref="J1" pin="22" pinfunction="Pin_22" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+    </net>
+    <net code="49" name="LED6" class="Default">
+      <node ref="J1" pin="20" pinfunction="Pin_20" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+    </net>
+    <net code="50" name="LED7" class="Default">
+      <node ref="J1" pin="18" pinfunction="Pin_18" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+    </net>
+    <net code="52" name="Net-(D1-A)" class="Default">
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+    </net>
+    <net code="53" name="Net-(D2-A)" class="Default">
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="54" name="Net-(D3-A)" class="Default">
+      <node ref="D3" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+    </net>
+    <net code="55" name="Net-(D4-A)" class="Default">
+      <node ref="D4" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+    </net>
+    <net code="56" name="Net-(D5-A)" class="Default">
+      <node ref="D5" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+    </net>
+    <net code="57" name="Net-(D6-A)" class="Default">
+      <node ref="D6" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+    </net>
+    <net code="58" name="Net-(D7-A)" class="Default">
+      <node ref="D7" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="59" name="Net-(D8-A)" class="Default">
+      <node ref="D8" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+    </net>
+    <net code="60" name="Net-(IC1-A)" class="Default">
+      <node ref="IC1" pin="12" pinfunction="A" pintype="passive"/>
+      <node ref="R22" pin="2" pintype="passive"/>
+    </net>
+    <net code="61" name="Net-(IC1-B)" class="Default">
+      <node ref="IC1" pin="11" pinfunction="B" pintype="passive"/>
+      <node ref="R23" pin="2" pintype="passive"/>
+    </net>
+    <net code="62" name="Net-(IC1-Y)" class="Default">
+      <node ref="IC1" pin="9" pinfunction="Y" pintype="passive"/>
+      <node ref="R21" pin="2" pintype="passive"/>
+    </net>
+    <net code="63" name="Net-(IC1-Z)" class="Default">
+      <node ref="IC1" pin="10" pinfunction="Z" pintype="passive"/>
+      <node ref="R20" pin="2" pintype="passive"/>
+    </net>
+    <net code="64" name="Net-(J2-Pad7)" class="Default">
+      <node ref="J2" pin="7" pintype="passive"/>
+      <node ref="R25" pin="1" pintype="passive"/>
+    </net>
+    <net code="65" name="Net-(P1-CLK)" class="Default">
+      <node ref="P1" pin="5" pinfunction="CLK" pintype="input"/>
+      <node ref="R26" pin="1" pintype="passive"/>
+    </net>
+    <net code="66" name="Net-(U2-V3)" class="Default">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="V3" pintype="passive"/>
+    </net>
+    <net code="67" name="Net-(U7-A)" class="Default">
+      <node ref="R19" pin="2" pintype="passive"/>
+      <node ref="R24" pin="1" pintype="passive"/>
+      <node ref="U7" pin="2" pinfunction="A" pintype="input"/>
+    </net>
+    <net code="68" name="Net-(U8-C1+)" class="Default">
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="U8" pin="1" pinfunction="C1+" pintype="passive"/>
+    </net>
+    <net code="69" name="Net-(U8-C1-)" class="Default">
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="U8" pin="3" pinfunction="C1-" pintype="passive"/>
+    </net>
+    <net code="70" name="Net-(U8-C2+)" class="Default">
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="U8" pin="4" pinfunction="C2+" pintype="passive"/>
+    </net>
+    <net code="71" name="Net-(U8-C2-)" class="Default">
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="U8" pin="5" pinfunction="C2-" pintype="passive"/>
+    </net>
+    <net code="72" name="Net-(U8-VS+)" class="Default">
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="U8" pin="2" pinfunction="VS+" pintype="power_out"/>
+    </net>
+    <net code="73" name="Net-(U8-VS-)" class="Default">
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="U8" pin="6" pinfunction="VS-" pintype="power_out"/>
+    </net>
+    <net code="74" name="Net-(X1-OUT)" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="X1" pin="3" pinfunction="OUT" pintype="output"/>
+    </net>
+    <net code="75" name="SERIAL0_RXD" class="Default">
+      <node ref="J1" pin="25" pinfunction="Pin_25" pintype="passive"/>
+      <node ref="U2" pin="9" pinfunction="RXD0" pintype="input"/>
+    </net>
+    <net code="76" name="SERIAL0_TXD" class="Default">
+      <node ref="J1" pin="23" pinfunction="Pin_23" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="TXD0" pintype="output"/>
+    </net>
+    <net code="77" name="SERIAL1_RXD" class="Default">
+      <node ref="J1" pin="21" pinfunction="Pin_21" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="RXD1" pintype="input"/>
+    </net>
+    <net code="78" name="SERIAL1_TXD" class="Default">
+      <node ref="J1" pin="19" pinfunction="Pin_19" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="TXD1" pintype="output"/>
+    </net>
+    <net code="79" name="Shield" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="J3" pin="6" pinfunction="Shield" pintype="passive"/>
+      <node ref="R17" pin="1" pintype="passive"/>
+    </net>
+    <net code="80" name="unconnected-(IC1-N.C._1-Pad1)" class="Default">
+      <node ref="IC1" pin="1" pinfunction="N.C._1" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(IC1-N.C._2-Pad8)" class="Default">
+      <node ref="IC1" pin="8" pinfunction="N.C._2" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(J3-ID-Pad4)" class="Default">
+      <node ref="J3" pin="4" pinfunction="ID" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(J4-Pad2)" class="Default">
+      <node ref="J4" pin="2" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U6-IO2-Pad3)" class="Default">
+      <node ref="U6" pin="3" pinfunction="IO2" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U6-IO3-Pad4)" class="Default">
+      <node ref="U6" pin="4" pinfunction="IO3" pintype="passive+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U8-T2OUT-Pad7)" class="Default">
+      <node ref="U8" pin="7" pinfunction="T2OUT" pintype="output+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(X1-EN-Pad1)" class="Default">
+      <node ref="X1" pin="1" pinfunction="EN" pintype="input+no_connect"/>
+    </net>
+  </nets>
+</export>

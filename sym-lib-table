@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "CH342K")(type "KiCad")(uri "${KIPRJMOD}/CH342K.kicad_sym")(options "")(descr ""))
+  (lib (name "DM3CS-SF")(type "Legacy")(uri "${KIPRJMOD}/DM3CS-SF.lib")(options "")(descr ""))
+  (lib (name "MAX3491ESD+T")(type "KiCad")(uri "${KIPRJMOD}/MAX3491ESD+T.kicad_sym")(options "")(descr ""))
+)
